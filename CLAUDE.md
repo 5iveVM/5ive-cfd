@@ -39,17 +39,17 @@ All compiled artifacts are output to the `build/` directory as `.five` files (by
 npm test
 
 # Run specific tests by name filter
-5ive test --filter "test_add"
+node ../five-cli/dist/index.js test --filter "test_add"
 
 # Run with watch mode for continuous testing
-5ive test --watch
+node ../five-cli/dist/index.js test --watch
 
 # Run with verbose output
-5ive test --verbose
+node ../five-cli/dist/index.js test --verbose
 
 # Run tests on-chain (requires localnet/devnet setup)
-5ive test --on-chain --target local
-5ive test --on-chain --target devnet
+node ../five-cli/dist/index.js test --on-chain --target local
+node ../five-cli/dist/index.js test --on-chain --target devnet
 ```
 
 **Writing tests:**
@@ -317,10 +317,10 @@ const signature = await sendAndConfirmTransaction(connection, tx, [payer]);
 npm test
 
 # Watch mode for rapid iteration
-5ive test --watch
+node ../five-cli/dist/index.js test --watch
 
 # Verbose output to debug test failures
-5ive test --verbose
+node ../five-cli/dist/index.js test --verbose
 ```
 
 ### On-Chain Testing
