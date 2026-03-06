@@ -5,7 +5,7 @@ Get the CFD contract running in minutes.
 ## Prerequisites
 
 - Node.js 18+
-- 5IVE CLI: `npm install -g @5ive-tech/cli`
+- 5IVE CLI: `node ../five-cli/dist/index.js --help`
 - Solana CLI (optional, for devnet testing)
 
 ## Installation & Setup
@@ -226,10 +226,10 @@ account Position {
 npm test
 
 # 4) Filter specific tests
-5ive test --filter "test_long_position"
+node ../five-cli/dist/index.js test --filter "test_long_position"
 
 # 5) Watch mode for rapid iteration
-5ive test --watch
+node ../five-cli/dist/index.js test --watch
 
 # 6) View test outputs
 npm test -- --verbose
@@ -314,4 +314,4 @@ For issues or questions:
 1. Check [AGENTS.md](../AGENTS.md) for 5IVE DSL specifics
 2. Review [DIFFERENCE_CONTRACT.md](./DIFFERENCE_CONTRACT.md) for contract details
 3. Run tests to validate: `npm test`
-4. Enable verbose output: `5ive test --verbose`
+4. Enable verbose output: `node ../five-cli/dist/index.js test --verbose`

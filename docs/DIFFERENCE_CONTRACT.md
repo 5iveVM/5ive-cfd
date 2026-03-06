@@ -341,8 +341,8 @@ The contract includes comprehensive tests in `tests/main.test.v`:
 **Running tests**:
 ```bash
 npm test                           # Run all tests
-5ive test --filter "test_long"    # Run long-related tests
-5ive test --watch                 # Continuous testing
+node ../five-cli/dist/index.js test --filter "test_long"    # Run long-related tests
+node ../five-cli/dist/index.js test --watch                 # Continuous testing
 ```
 
 ## Client Usage
@@ -547,10 +547,10 @@ Partial liquidation is not implemented—losses either:
 npm test --filter "test_long"
 
 # Watch mode for rapid iteration
-5ive test --watch
+node ../five-cli/dist/index.js test --watch
 
 # Verbose output for debugging
-5ive test --verbose
+node ../five-cli/dist/index.js test --verbose
 ```
 
 ## Future Enhancements
