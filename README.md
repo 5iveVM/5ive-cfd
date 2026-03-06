@@ -111,6 +111,12 @@ npm run deploy
 - `build/` - Compiled bytecode
 - `docs/` - Documentation
 - `five.toml` - Project configuration
+- `SCENARIOS.md` - Canonical local/on-chain run paths
+
+## Scope
+
+- Works today: core CFD contract lifecycle, local tests, and baseline on-chain client flow.
+- Deferred/blocked: advanced SPL/CPI extensions tracked under `docs/` where compiler/runtime support is still evolving.
 
 ## Multi-File Projects
 
