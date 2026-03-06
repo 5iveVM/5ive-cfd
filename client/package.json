@@ -9,7 +9,7 @@
     "run": "npm run build && node dist/main.js"
   },
   "dependencies": {
-    "@5ive-tech/sdk": "^1.1.7",
+    "@5ive-tech/sdk": "file:../../five-sdk",
     "@solana/web3.js": "^1.98.4"
   },
   "devDependencies": {

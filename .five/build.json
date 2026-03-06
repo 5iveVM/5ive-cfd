@@ -1,0 +1,13 @@
+{
+  "artifact_path": "/Users/ivmidable/Development/five-mono/5ive-cfd/build/main.five",
+  "compiler_version": "unknown",
+  "source_files": [
+    "/Users/ivmidable/Development/five-mono/5ive-cfd/src/main.v"
+  ],
+  "target": "vm",
+  "timestamp": "2026-03-06T19:48:59.213Z",
+  "hash": "af76c62986c201baf3bb22b6a501cf744b160c16eda96c30436c750de407774f",
+  "format": "five",
+  "entry_point": "src/main.v",
+  "source_dir": "src"
+}
