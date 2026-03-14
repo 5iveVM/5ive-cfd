@@ -29,6 +29,11 @@ import { CLIENT_ENV } from './env.js';
 // Configuration
 const RPC_URL = CLIENT_ENV.rpcUrl;
 const FIVE_VM_PROGRAM_ID = CLIENT_ENV.fiveVmProgramId;
+const VM_STATE_BY_NETWORK: Record<string, string> = {
+  localnet: '3grckjTe9o2AcNq7GWRtJFsYBHdsTAZeSDCGcUkyftCm',
+  devnet: '8ip3qGGETf8774jo6kXbsTTrMm5V9bLuGC4znmyZjT3z',
+  mainnet: 'GMQFFG9iy63CyUTq1pbXrAK9AcWYLbtcx5vm6KUT7CDY',
+};
 
 // File paths
 const SCRIPT_ACCOUNT_FILE = join(process.cwd(), 'script-account.json');
@@ -41,9 +46,7 @@ const CLOSE_POSITION_INDEX = 3;
 const VM_STATE_PDA =
   process.env.FIVE_VM_STATE_PDA ||
   process.env.VM_STATE_PDA ||
-  (CLIENT_ENV.network === 'devnet'
-    ? '8ip3qGGETf8774jo6kXbsTTrMm5V9bLuGC4znmyZjT3z'
-    : 'GMQFFG9iy63CyUTq1pbXrAK9AcWYLbtcx5vm6KUT7CDY');
+  (VM_STATE_BY_NETWORK[CLIENT_ENV.network] || VM_STATE_BY_NETWORK.localnet);
 const FEE_VAULT_SEED_PREFIX = Buffer.from([0xff, ...Buffer.from('five_vm_fee_vault_v1')]);
 const CFD_INIT_ABI = {
   functions: [

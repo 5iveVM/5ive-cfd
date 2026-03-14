@@ -8,7 +8,7 @@
 //   - Protocol fee on open/close credited to treasury
 //   - Emergency pause by authority
 
-use "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"::{transfer};
+use std::interfaces::spl_token;
 
 account Position {
     user: pubkey;
@@ -108,7 +108,7 @@ pub open_position(
     let net_collateral: u64 = collateral - fee;
 
     // Transfer full collateral (including fee) to vault
-    transfer(user_collateral_account, vault, usr, collateral);
+    spl_token::transfer(user_collateral_account, vault, usr, collateral);
 
     // Half of open fee seeds the insurance fund
     let insurance_cut: u64 = fee / 2;
@@ -226,7 +226,7 @@ pub close_position(
     }
 
     if (settled > 0) {
-        transfer(vault, user_collateral_account, usr, settled);
+        spl_token::transfer(vault, user_collateral_account, usr, settled);
     }
 
     // Reduce open interest
@@ -288,7 +288,7 @@ pub liquidate_position(
     let reward: u64 = remaining / 10;
 
     if (reward > 0) {
-        transfer(vault, liquidator_reward_account, liquidator, reward);
+        spl_token::transfer(vault, liquidator_reward_account, liquidator, reward);
     } else {
         // Bankrupt position: draw from insurance fund to incentivize liquidators
         let backstop: u64 = cfd.insurance_fund / 100;
