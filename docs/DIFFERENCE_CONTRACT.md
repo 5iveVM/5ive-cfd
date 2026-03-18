@@ -394,7 +394,7 @@ Edit `client/main.ts` to customize:
 
 ```typescript
 const DEVNET_RPC_URL = 'https://api.devnet.solana.com';
-const DEVNET_FIVE_VM_PROGRAM_ID = '4Qxf3pbCse2veUgZVMiAm3nWqJrYo2pT4suxHKMJdK1d';
+const DEVNET_FIVE_VM_PROGRAM_ID = '5ive5hbC3aRsvq37MP5m4sHtTSFxT4Cq1smS4ddyWJ6h';
 
 // Override accounts for specific functions
 const ACCOUNT_OVERRIDES = {
