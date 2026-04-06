@@ -73,7 +73,7 @@ A **production-grade DeFi derivatives contract** with:
 #### Issue #1: SPL Token Interface with Long Program ID ❌ BLOCKING
 **What fails:**
 ```v
-interface SPLToken @program("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA") {
+interface SPLToken @program("55555SyrYLzydvDMBhAL8uo6h4WETHTm81z8btf6nAVJ") {
     transfer @discriminator(3) (...);
 }
 ```
