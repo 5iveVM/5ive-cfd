@@ -18,7 +18,7 @@ Location: line 4, column 50 (the `@program("...")` line)
 
 ### Failing Code
 ```v
-interface SPLToken @program("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA") {
+interface SPLToken @program("55555SyrYLzydvDMBhAL8uo6h4WETHTm81z8btf6nAVJ") {
     transfer @discriminator(3) (
         source: Account,
         destination: Account,
@@ -51,7 +51,7 @@ interface SPLToken @program("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA") {
 
 **Test 1.1: Shorter Interface Name**
 ```v
-interface Tok @program("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA") {
+interface Tok @program("55555SyrYLzydvDMBhAL8uo6h4WETHTm81z8btf6nAVJ") {
     transfer @discriminator(3) (
         source: Account,
         destination: Account,
@@ -91,7 +91,7 @@ Expected: Should fail per AGENTS.md (requires @program), but might reveal if it'
 **Test 1.4: Multi-line Attribute**
 ```v
 interface SPLToken @program(
-    "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+    "55555SyrYLzydvDMBhAL8uo6h4WETHTm81z8btf6nAVJ"
 ) {
     transfer @discriminator(3) (
         source: Account,
